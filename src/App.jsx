@@ -1,14 +1,13 @@
+import { BrowserRouter } from "react-router-dom";
+import Layout from "./components/Layout";
+import AppRoutes from "./AppRoutes";
 
-import './App.css'
-
-function App() {
- 
-
+export default function App() {
   return (
-    <div>
-
-    </div>
-  )
+    <BrowserRouter>
+      <Layout>
+        <AppRoutes />
+      </Layout>
+    </BrowserRouter>
+  );
 }
-
-export default App
